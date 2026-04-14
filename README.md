@@ -56,7 +56,7 @@ El trabajo incluye implementaciones en **Python**, **Excel** (con macro VBA) y u
 
 ### 🌐 Página web interactiva
 - Accede directamente al enlace (una vez publicado en GitHub Pages):  
-  **https://tuusuario.github.io/proyecto-metodos-iterativos/sistemas_lineales.html**
+  **https://sergiiumsa.github.io/PageMetNum/**
 - Puedes cambiar el tamaño del sistema (2 a 6), ingresar los coeficientes de `A` y `b`, seleccionar método, ajustar ω para SOR y obtener la solución junto con la tabla de iteraciones.
 
 ---
